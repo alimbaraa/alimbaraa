@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Nikoloz 👋
 
-<!--
-**alimbaraa/alimbaraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Backend Developer focused on Java and Spring Boot.
 
-Here are some ideas to get you started:
+I enjoy building backend systems, working with APIs, and learning how real-world applications are structured.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+- Backend developer (Java / Spring Boot)
+- Focused on REST APIs and database design
+- Currently studying Cybersecurity at university
+- Interested in backend systems and security
+
+---
+
+## 🛠️ Tech Stack
+- Java
+- Spring Boot
+- Spring Security
+- JWT
+- MySQL / PostgreSQL
+- React (basic integration)
+- Git & GitHub
+- Postman
+
+---
+
+## 📂 Projects
+- Library Management System (Spring Boot + JWT)
+- JavaFX Music Player (Desktop app)
+- Security analysis tool (educational project)
+
+---
+
+## 📫 Contact
+- Email: alimbarashvilinikusha@gmail.com  
+- LinkedIn: Nikoloz Alimbarashvili  
